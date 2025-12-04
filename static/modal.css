@@ -1,0 +1,27 @@
+.modal{
+    z-index: 1; /* Places the modal above other elements on the page (higher stack order) */
+    display: block; /* Hides the modal by default until it’s triggered to show */
+    position: fixed; /* Keeps the modal in a fixed position relative to the viewport */
+    left: 0; /* Positions the modal to start from the left edge of the screen */
+    right: 0; /* Extends the modal to the right edge of the screen */
+    width: 100%; /* Makes the modal span the full width of the viewport */
+    height: 100%; /* Makes the modal span the full height of the viewport */
+    overflow: auto; /* Allows scrolling inside the modal if content exceeds the viewport */
+    background-color: rgba(0, 0, 0, 0.5); /* Adds a semi-transparent black background (overlay effect) */
+}
+
+.modal-content{
+    background-color: white; /* Sets the modal’s content area background to white */
+    margin: 15%; /* Centers the modal vertically and horizontally with outer spacing */
+    padding: 20px; /* Adds inner spacing around the modal content */
+    border: 1px solid black; /* Gives the modal content a thin black border */
+    width: 80%; /* Sets the modal content width to 80% of the viewport */
+    max-width: 500px; /* Prevents the modal from exceeding 500px width on large screens */
+}
+
+.close{
+    color: #aaa; /* Sets the close button color to light gray */
+    float: right; /* Positions the close button to the right side of the modal header */
+    font-size: 28px; /* Increases the size of the close (×) icon/text */
+    font-weight: bold; /* Makes the close icon/text bold */
+}
